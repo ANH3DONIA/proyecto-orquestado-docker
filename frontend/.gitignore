@@ -1,0 +1,18 @@
+# Dependencias y compilación
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Variables de entorno y sistema
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Archivos locales de herramientas
+.claude/
+.impeccable/
+AGENTS.md
+PRODUCT.md
